@@ -4,7 +4,7 @@
 
 android-gradle-plugin = "9.5.3"
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 
 kotlinx-coroutines = "1.11.0"
 
